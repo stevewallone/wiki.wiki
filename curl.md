@@ -1,1 +1,3 @@
-Welcome to the wiki wiki!
+OAuth Post that retrieves a token
+> tokenJson=$(curl -k -X POST -H "Accept: application/json" -d "${POST_BODY}" https://${CLIENT_ID}:${CLIENT_SECRET}@${SSO_SERVER}/oauth/token)
+
