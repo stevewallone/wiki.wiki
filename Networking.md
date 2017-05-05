@@ -1,6 +1,7 @@
 # CIDR
 Tool to calculate CIDR ranges - http://www.ipaddressguide.com/cidr
 
+# Trouble Shooting Tools
 ifconfig (or ip link, ip addr) - for obtaining information about network interfaces<br>
 
 ping - for validating, if target host is accessible from my machine. ping is also could be used for basic DNS diagnostics - we could ping host by IP-address or by its hostname and then decide if DNS works at all. And then traceroute or tracepath or mtr to look what's going on on the way to there.<br>
