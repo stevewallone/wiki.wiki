@@ -1,5 +1,6 @@
 # openssl
 Get certificate - openssl s_client -host 10.0.0.10 -port 25555 -showcerts
+https://www.sslshopper.com/article-most-common-openssl-commands.html
 
 # CIDR
 Tool to calculate CIDR ranges - http://www.ipaddressguide.com/cidr
