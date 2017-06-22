@@ -10,6 +10,8 @@ Docker image jump box "cfjump" - https://github.com/RamXX/cfjump
 >    Execute example:
 >    UPDATE installs SET status='failed', finished_at='2017-05-04T13:58:39.620Z', finished=true WHERE id='23';
 
+- Viewing the PCF Manifest from Ops Man - https://<opsman/debug/files
+
 #PCF Azure
 
 - the bosh private key used to ssh to VMs can be retrieved from OpsMan->Director Tile->Azure Config
