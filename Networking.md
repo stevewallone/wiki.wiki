@@ -1,6 +1,12 @@
 # openssl
-Get certificate - openssl s_client -host 10.0.0.10 -port 25555 -showcerts
 https://www.sslshopper.com/article-most-common-openssl-commands.html
+
+Get certificate
+* openssl s_client -host 10.0.0.10 -port 25555 -showcerts
+
+
+Generate self-signed cert and key.
+* openssl req -newkey rsa:4096 -nodes -sha512 -x509 -days 3650 -nodes -out concourse.pem -keyout concourse-key.pem
 
 # CIDR
 Tool to calculate CIDR ranges - http://www.ipaddressguide.com/cidr
