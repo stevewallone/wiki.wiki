@@ -7,6 +7,7 @@ Get certificate
 
 Generate self-signed cert and key.
 * openssl req -newkey rsa:4096 -nodes -sha512 -x509 -days 3650 -nodes -out concourse.pem -keyout concourse-key.pem
+* https://workaround.org/ispmail/jessie/create-certificate
 
 # CIDR
 Tool to calculate CIDR ranges - http://www.ipaddressguide.com/cidr
