@@ -1,3 +1,17 @@
+# SSH
+================
+<br>If you get the following SSH Error:
+
+$ Received disconnect from host: 2: Too many authentication failures for root<br>
+This could happen if you have (default on my system) five or more DSA/RSA identity files stored in your .ssh directory. In this case if the -i option isn't specified at the command line the ssh client will first attempt to login using each identity (private key) and next prompt for password authentication. However, sshd drops the connection after five bad login attempts (again default may vary).
+
+So if you have a number of private keys in your .ssh directory you could disable Public Key Authentication at the command line using the -o optional argument.
+
+For example:
+
+$ ssh -o PubkeyAuthentication=no root@host<br>
+==================<br>
+
 # openssl
 https://www.sslshopper.com/article-most-common-openssl-commands.html
 
