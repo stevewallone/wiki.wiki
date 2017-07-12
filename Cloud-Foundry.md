@@ -14,10 +14,6 @@ Docker image jump box "cfjump" - https://github.com/RamXX/cfjump
 
 - Viewing the PCF Manifest from Ops Man - https://<opsman/debug/files
 
-- Director credentials found in OpsMan Tile->Credentials->Directory Credentials
-
-- Targeting bosh director from ops man VM. "bosh --ca-cert /var/tempest/workspaces/default/root_ca_certificate target 172.28.101.50"
-
 # PCF Azure
 
 - the bosh private key used to ssh to VMs can be retrieved from OpsMan->Director Tile->Azure Config
