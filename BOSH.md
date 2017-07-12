@@ -1,7 +1,7 @@
 # Quick ref
-*bosh alias-env <alias> -e <endpoint> --ca-cert=<cert>  <--- target environment
+* bosh alias-env <alias> -e <endpoint> --ca-cert=<cert>  <--- target environment
 export BOSH_ENVIRONMENT=<alias>     <--- takes the place of the "-e option"
-*bosh l   <--- login in OR set the below environment variables.<br>
+* bosh l   <--- login in OR set the below environment variables.<br>
    export BOSH_CLIENT<br>
    export BOSH_CLIENT_SECRET
 
