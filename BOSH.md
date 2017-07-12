@@ -1,3 +1,10 @@
+# Quick ref
+bosh alias-env <alias> -e <endpoint> --ca-cert=<cert>  <--- target environment
+export BOSH_ENVIRONMENT=<alias>     <--- takes the place of the "-e option"
+bosh l   <--- login in OR set the below environment variables.
+export BOSH_CLIENT
+export BOSH_CLIENT_SECRET
+
 # PCF Ops Man
 - Director credentials found in OpsMan Tile->Credentials->Directory Credentials
 
