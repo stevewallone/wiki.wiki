@@ -1,7 +1,7 @@
-# Get an image from docker hub
-docker pull <org>/<image>:latest
+**Get an image from docker hub**<br>
+`docker pull <org>/<image>:latest`
 
-# Run an image
+**Run an image**
 
-# Reference
-https://docs.docker.com/get-started
+**Reference**<br>
+`https://docs.docker.com/get-started`
