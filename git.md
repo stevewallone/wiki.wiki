@@ -1,6 +1,6 @@
 ### Squash commits
 
-git rebase -i <SHA>
+git rebase -i \<SHA\>
 
 **Example**<br>
 commit log<br>
