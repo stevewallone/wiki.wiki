@@ -11,3 +11,4 @@ Notes:
 I clicked on "Login" in the home page "Get Started" section.
 super cool login page!
 Slack access required extra steps. 
+I had to refresh the dashboard before all my repos were seen.
