@@ -1,3 +1,10 @@
+#!/bin/bash
+
+pwd
+git fetch -a
+git commit -am "$1"
+git push
+
 ### Squash commits
 
 git rebase -i \<SHA\>
