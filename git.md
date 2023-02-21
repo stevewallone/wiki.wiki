@@ -1,3 +1,4 @@
+```
 #!/bin/bash
 
 pwd
@@ -8,6 +9,7 @@ git push
 ### Squash commits
 
 git rebase -i \<SHA\>
+```
 
 **Example**<br>
 commit log<br>
@@ -47,3 +49,5 @@ https://www.atlassian.com/git/tutorials/undoing-changes
 `To ssh://bitbucket.davita.com/jm/master-base-configs`
    `805f2fd..db0cd91  master -> master`
 
+### Shortcuts
+https://bholmes.dev/blog/4-git-shortcuts-that-define-my-workflow/
