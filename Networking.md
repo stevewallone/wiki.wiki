@@ -27,6 +27,9 @@ Generate self-signed cert and key.
 * openssl req -newkey rsa:4096 -nodes -sha512 -x509 -days 3650 -nodes -out concourse.pem -keyout concourse-key.pem
 * https://workaround.org/ispmail/jessie/create-certificate
 
+Show certificate details
+* openssl x509 -in <cert file.[crt | pem] -text -noout
+
 # CIDR
 Tool to calculate CIDR ranges - http://www.ipaddressguide.com/cidr
 
