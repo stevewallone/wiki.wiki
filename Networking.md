@@ -22,10 +22,15 @@ https://www.sslshopper.com/article-most-common-openssl-commands.html
 Get certificate
 * openssl s_client -host 10.0.0.10 -port 25555 -showcerts
 
-
 Generate self-signed cert and key.
 * openssl req -newkey rsa:4096 -nodes -sha512 -x509 -days 3650 -nodes -out concourse.pem -keyout concourse-key.pem
 * https://workaround.org/ispmail/jessie/create-certificate
+
+Create private key
+* openssl genrsa -out my-private.key 2048
+
+Create certificate signing request
+* openssl req -new -key my-private.key -subj "/CN=mycommonname" -out my-request.csr
 
 Show certificate details
 * openssl x509 -in <cert file.[crt | pem] -text -noout
