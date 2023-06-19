@@ -1,6 +1,16 @@
 # Kubernetes
 [Tool for troubleshooting k8s network issues](https://github.com/nicolaka/netshoot)
 
+# Interface manipulation
+ip route    <-- show routes
+ip link     <-- same as route
+ip addr     <-- show interfaces
+
+# Network Namespaces
+ip netns add <name>       <-- Add a network namespace
+ip netns                  <-- List network namespace
+ip netns exec <name> ip link       <-- show network interfaces within the specified network namespace.
+
 # SSH
 ================
 
