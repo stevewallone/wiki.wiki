@@ -13,6 +13,7 @@ ip addr     <-- show interfaces
 ip netns add <name>       <-- Add a network namespace
 ip netns                  <-- List network namespace
 ip netns exec <name> ip link       <-- show network interfaces within the specified network namespace.
+ip -n <name> link                  <-- shorthand for the above command
 ```
 
 # SSH
