@@ -26,3 +26,9 @@ result: <br>
 56
 ]
 ```
+
+Other comparisons<br>
+@ == 40 <br>
+@ != 40 <br>
+@ in [40, 56] <br>
+@ nin [40, 56] <br>
