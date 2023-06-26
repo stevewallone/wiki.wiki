@@ -20,7 +20,9 @@ Query for elements > 40
 
 $[?( @ > 40 )] <br>
 result: <br>
+```
 [
 43,
 56
 ]
+```
