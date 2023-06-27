@@ -2,6 +2,15 @@
 [jsonpath online evaluator](https://jsonpath.com/)
   
 # kubectl
+{"\n"}  <-- newline<br>
+{"\t"}  <-- tab
+
+```
+kubectl get nodes -o=jsonpath='{.items[*].metadata.name}{"\n"}{.items[*].status.capacity.cpu}'
+
+master node01
+4      4
+```
 
 # Query Basics
 [json path](https://github.com/json-path/JsonPath)
