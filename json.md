@@ -49,6 +49,9 @@ result: <br>
 ]
 ```
 
+$[-1:0]   <-- Get the last element
+$[-3:]    <-- The last three elements
+
 $.*.color   <-- returns a list of the color attribute of every element in the dictionary
 $[*].color <-- returns the color attribute of every element in the array
 
