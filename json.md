@@ -12,6 +12,24 @@ master node01
 4      4
 ```
 
+## Loops - Range
+
+This is the desired result.
+```
+for each node
+  print node name \t print cpu count \n
+end for
+```
+{range <range specifier}{.attributex}{other attributes and formatting}{end}<br>
+
+example:
+```
+kubectl get nodes -o=jsonpath='{range .items[*]}{.metadata.name}{"\t"}{.status.capacity.cpu}{"\n"}{end}'
+
+master    4
+node01    4
+```
+
 # Query Basics
 [json path](https://github.com/json-path/JsonPath)
 
