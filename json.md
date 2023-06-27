@@ -12,6 +12,21 @@ master node01
 4      4
 ```
 
+## Custom Columns
+```
+kubectl get node -o=custom-columns=<COLUMN NAME>:<JSON PATH>
+```
+custom-column json path excludes the array name, as custom-column assumes it is for every item in the array.
+
+Example:
+```
+kubectl get nodes -o=custom-columns=NODE:.metadata.name,CPU:.status.capacity.cpu
+
+NODE    CPU
+master   4
+node01   4
+```
+
 ## Loops - Range
 
 This is the desired result.
