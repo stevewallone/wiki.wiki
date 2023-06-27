@@ -4,6 +4,7 @@
 $ - root element<br>
 [] - array<br>
 {} - dictionary<br>
+* - wildcard<br>
 
 example.json (array)
 ```
@@ -28,6 +29,9 @@ result: <br>
 56
 ]
 ```
+
+$.*.color   <-- returns a list of the color attribute of every element in the dictionary
+$[*].color <-- returns the color attribute of every element in the array
 
 Other comparisons<br>
 @ == 40 <br>
