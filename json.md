@@ -39,6 +39,16 @@ result: <br>
 ]
 ```
 
+$[0:3]<br>   <-- NOTE: does not include element "3". It reads from element 0 up to, but not including element 3. 
+result: <br>
+```
+[
+12,
+43,
+23
+]
+```
+
 $.*.color   <-- returns a list of the color attribute of every element in the dictionary
 $[*].color <-- returns the color attribute of every element in the array
 
