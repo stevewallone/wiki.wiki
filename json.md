@@ -12,6 +12,16 @@ master node01
 4      4
 ```
 
+## Sort
+```
+kubectl get nodes --sort-by=.metadata.name
+
+NAME         STATUS   ROLES           AGE     VERSION
+kubemaster   Ready    control-plane   2d20h   v1.27.3
+kubenode01   Ready    <none>          45h     v1.27.3
+kubenode02   Ready    <none>          45h     v1.27.3
+```
+
 ## Custom Columns
 ```
 kubectl get node -o=custom-columns=<COLUMN NAME>:<JSON PATH>
