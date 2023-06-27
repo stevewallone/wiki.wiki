@@ -1,10 +1,15 @@
-# Query
+# Tools
+[jsonpath online evaluator](https://jsonpath.com/)
+  
+# kubectl
+
+# Query Basics
 [json path](https://github.com/json-path/JsonPath)
 
-$ - root element<br>
-[] - array<br>
-{} - dictionary<br>
-* - wildcard<br>
+> $ - root element<br>
+> [] - array<br>
+> {} - dictionary<br>
+> * - wildcard<br>
 
 example.json (array)
 ```
