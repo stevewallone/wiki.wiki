@@ -30,6 +30,15 @@ result: <br>
 ]
 ```
 
+$[0,3]<br>
+result: <br>
+```
+[
+12,
+23
+]
+```
+
 $.*.color   <-- returns a list of the color attribute of every element in the dictionary
 $[*].color <-- returns the color attribute of every element in the array
 
