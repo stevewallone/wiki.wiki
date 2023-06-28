@@ -19,6 +19,10 @@ spec:
             name: app-config
       command: ["sleep2.0"]            <-- overrides the ENTRYPOINT in the docker file
       args: ["10"]                     <-- overrides the CMD in the docker file
+  volumes:
+    - name: app-config-volume
+      configMap:
+        name: app-config
 ```
 
 # Deployment
