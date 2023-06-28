@@ -42,6 +42,13 @@ spec:
         secretName: app-secret
 ```
 
+# Service
+To create a service that exposes a pod use the `expose` command.
+```
+k expose pod messaging --port 6379 --name messaging-service
+```
+
+
 # Deployment
 
 k apply -f deployment-definition.yml<br>
