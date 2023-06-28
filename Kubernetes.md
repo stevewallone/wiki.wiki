@@ -46,6 +46,7 @@ spec:
 To create a service that exposes a pod use the `expose` command.
 ```
 k expose pod messaging --port 6379 --name messaging-service
+k expose deploy my-deploy --name=my-deploy-service --type NodePort --port 8080
 ```
 
 
