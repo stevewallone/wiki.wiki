@@ -49,3 +49,5 @@ k rollout undo <deployment name>        <-- rollback a deployment.
 
 - Recreate : Destroy all pods then recreate. Scale current replica set to 0. Create new one at replica count.
 - Rolling Update (default) : roll through the pods bringing one down and then up in sequence. Scale current replica set incrementally down by one. Scale new replica set up incrementally by one.
+
+# Secret
