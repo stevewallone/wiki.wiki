@@ -14,8 +14,13 @@ spec:
         - name: SOMENAME_SECRET
           valueFrom:
             secretKeyRef:
+              name: app-secret
+              key: DB_PASSWORD
       envFrom:
         - configMapRef:
+            name: app-config
+      envFrom:
+        - secretRef
             name: app-config
       command: ["sleep2.0"]            <-- overrides the ENTRYPOINT in the docker file
       args: ["10"]                     <-- overrides the CMD in the docker file
@@ -23,6 +28,9 @@ spec:
     - name: app-config-volume
       configMap:
         name: app-config
+    - name: app-secret-volume          <-- creates a directory /opt/app-secret-volumes with each attribute as a file.
+      secret:
+        secretName: app-secret
 ```
 
 # Deployment
