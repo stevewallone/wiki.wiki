@@ -6,6 +6,15 @@ spec:
       env:
         - name: SOMENAME
           value: somevalue
+        - name: SOMENAME_CONFIG_MAP
+          valueFrom:
+            configMapKeyRef:
+        - name: SOMENAME_SECRET
+          valueFrom:
+            secretKeyRef:
+      envFrom:
+        - configMapRef:
+            name: app-config
       command: ["sleep2.0"]            <-- overrides the ENTRYPOINT in the docker file
       args: ["10"]                     <-- overrides the CMD in the docker file
 ```
