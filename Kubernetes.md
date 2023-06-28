@@ -4,7 +4,7 @@ spec:
   containers:
     - name: mypod
       env:
-        - name: somename
+        - name: SOMENAME
           value: somevalue
       command: ["sleep2.0"]            <-- overrides the ENTRYPOINT in the docker file
       args: ["10"]                     <-- overrides the CMD in the docker file
