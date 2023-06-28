@@ -9,6 +9,8 @@ spec:
         - name: SOMENAME_CONFIG_MAP
           valueFrom:
             configMapKeyRef:
+              name: app-config
+              key: APP_COLOR
         - name: SOMENAME_SECRET
           valueFrom:
             secretKeyRef:
