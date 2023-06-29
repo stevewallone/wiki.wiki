@@ -42,6 +42,21 @@ spec:
         secretName: app-secret
 ```
 
+## Security Context
+```
+apiVersion: v1
+kind: Pod
+metadata:
+  name: security-context-demo-4
+spec:
+  containers:
+  - name: sec-ctx-4
+    image: gcr.io/google-samples/node-hello:1.0
+    securityContext:
+      capabilities:
+        add: ["NET_ADMIN", "SYS_TIME"]
+```
+
 # Service
 To create a service that exposes a pod use the `expose` command.
 ```
