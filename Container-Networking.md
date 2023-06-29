@@ -1,6 +1,6 @@
 # Subnet on host via bridge interface
 Host IP : 192.168.1.2
-Virtual Subnet on Host : 192,168.15.0/24
+Virtual Subnet on Host : 192.168.15.0/24
 
 ```
 ip link add v-net-0 type bridge       <-- adds a bridge interface on the host to create a virtual network on the host
