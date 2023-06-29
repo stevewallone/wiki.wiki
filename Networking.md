@@ -46,6 +46,7 @@ Create private key
 
 Create certificate signing request
 * openssl req -new -key my-private.key -subj "/CN=mycommonname" -out my-request.csr
+  * To add the user to a group, add a /O=<group> to the -subj option - i.e. -subj "/CN=mycommonname/Osystem:masters"
 
 Show certificate details
 * openssl x509 -in <cert file.[crt | pem] -text -noout
