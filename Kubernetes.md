@@ -102,6 +102,9 @@ spec:
         - podSelector:
             matchLabels:
                name: api-pod         <-- only allow traffic from pods with this label
+          namespaceSelector:
+            matchLabels:
+              name: prod             <-- limits to pods in namespaces with the label "name: prod"
       ports:                         <-- only allow traffic over these ports.
         - protocol: TCP
           port: 80
