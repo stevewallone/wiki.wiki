@@ -94,12 +94,15 @@ metadata:
 spec:
   podSelector:
     matchLabels:
-      role: db
+      role: db                      <-- Bind policy to pods with this label
   policyTypes:
     - Ingress
   ingress:
     - from:
-        ports:
+        - podSelector:
+            matchLabels:
+               name: api-pod         <-- only allow traffic from pods with this label
+      ports:                         <-- only allow traffic over these ports.
         - protocol: TCP
           port: 80
 ```
