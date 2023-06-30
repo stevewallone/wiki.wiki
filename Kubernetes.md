@@ -83,7 +83,7 @@ k rollout undo <deployment name>        <-- rollback a deployment.
 - Rolling Update (default) : roll through the pods bringing one down and then up in sequence. Scale current replica set incrementally down by one. Scale new replica set up incrementally by one.
 
 # Network Policy
-A network policy is linked to a pod using the "podSelector" field.
+Note: Network policies must be support by the networking solution. i.e. calico, weave-net. flannel does not support network policies. A network policy is linked to a pod using the "podSelector" field.
 
 ```
 apiVersion: networking.k8s.io/v1
