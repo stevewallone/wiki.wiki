@@ -82,4 +82,26 @@ k rollout undo <deployment name>        <-- rollback a deployment.
 - Recreate : Destroy all pods then recreate. Scale current replica set to 0. Create new one at replica count.
 - Rolling Update (default) : roll through the pods bringing one down and then up in sequence. Scale current replica set incrementally down by one. Scale new replica set up incrementally by one.
 
+# Network Policy
+A network policy is linked to a pod using the "podSelector" field.
+
+```
+apiVersion: networking.k8s.io/v1
+kind: NetworkPolicy
+metadata:
+  name: test-network-policy
+  namespace: default
+spec:
+  podSelector:
+    matchLabels:
+      role: db
+  policyTypes:
+    - Ingress
+  ingress:
+    - from:
+        ports:
+        - protocol: TCP
+          port: 80
+```
+
 # Secret
