@@ -4,8 +4,6 @@
 
 7 - 1%            metric-server
 
-16 - 2%
-
 21 - 2% easy
 
 22 - 2% medium
