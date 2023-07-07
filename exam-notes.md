@@ -13,3 +13,8 @@
 22 - 2% medium
 
 23 - 2% medium
+
+```
+export do="--dry-run=client -o yaml"
+export now="--force --grace-period 0
+```
