@@ -37,3 +37,13 @@
 19 - 3%
 
 20 - 10% X
+
+21 - 2% easy
+
+22 - 2% medium
+
+23 - 2% medium
+
+24 - 9% medium
+
+25 - 8% easy
