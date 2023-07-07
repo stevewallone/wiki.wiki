@@ -1,4 +1,3 @@
-7 - 1%            metric-server
 
 ```
 export do="--dry-run=client -o yaml"
