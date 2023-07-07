@@ -8,3 +8,9 @@ export now="--force --grace-period 0
 Write the names of all namespaced Kubernetes resources
 k api-resources --namespaced -o name
 ```
+
+```
+Resource use:
+kubectl top node
+kubectl top pod --container
+```
