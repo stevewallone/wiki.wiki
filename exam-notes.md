@@ -4,8 +4,6 @@
 
 7 - 1%            metric-server
 
-22 - 2% medium
-
 23 - 2% medium
 
 ```
