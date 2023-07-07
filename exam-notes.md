@@ -17,5 +17,3 @@
 23 - 2% medium
 
 24 - 9% medium
-
-25 - 8% easy
