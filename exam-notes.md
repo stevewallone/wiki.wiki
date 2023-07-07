@@ -15,5 +15,3 @@
 22 - 2% medium
 
 23 - 2% medium
-
-24 - 9% medium
