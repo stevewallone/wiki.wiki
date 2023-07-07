@@ -4,8 +4,6 @@
 
 7 - 1%            metric-server
 
-23 - 2% medium
-
 ```
 export do="--dry-run=client -o yaml"
 export now="--force --grace-period 0
