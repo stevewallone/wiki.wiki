@@ -14,3 +14,8 @@ Resource use:
 kubectl top node
 kubectl top pod --container
 ```
+
+```
+Join a worker node to a cluster
+kubeadm token create --print-join-command
+```
