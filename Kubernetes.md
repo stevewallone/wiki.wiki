@@ -111,3 +111,6 @@ spec:
 ```
 
 # Secret
+
+# kube-proxy
+To see iptable rules use the `iptables-save` command.
