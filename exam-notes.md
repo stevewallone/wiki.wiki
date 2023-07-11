@@ -5,6 +5,11 @@ export now="--force --grace-period 0
 ```
 
 ```
+kube-proxy iptables rules:
+> iptables-save | grep <some service of interest>
+```
+
+```
 Write the names of all namespaced Kubernetes resources
 k api-resources --namespaced -o name
 ```
