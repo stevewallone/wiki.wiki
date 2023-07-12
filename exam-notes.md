@@ -24,3 +24,8 @@ kubectl top pod --container
 Join a worker node to a cluster
 kubeadm token create --print-join-command
 ```
+
+```
+Retrieve data from etcd
+ETCD in Kubernetes stores data under /registry/{type}/{namespace}/{name}
+```
