@@ -5,3 +5,6 @@
 
 ## Content library
 https://wp-content.vmware.com/v2/latest/
+
+## WCP
+- stop wcp - vmon-cli -k wcp
